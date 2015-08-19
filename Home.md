@@ -6,5 +6,5 @@ If no script interpretor is provided, ScriptFS reads the first line of a file an
 
 Currently, scripts are read-only. Any other file will behave exactly like its counterpart on the local folder.
 
-For additional help about the command-line syntax to mount a filesystem, see [Documentation of syntax](Documentation-of-syntax). Also see an example session here.
+For additional help about the command-line syntax to mount a filesystem, see [Documentation of syntax](Documentation-of-syntax). Also see an [example session](Example-session) here.
 
