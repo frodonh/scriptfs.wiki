@@ -37,4 +37,4 @@ For each script file detected as such, the program file is executed and its stan
 
 When no procedure (`-p`) is set, the program behaves as is only one procedure `-p auto` was used.
 
-See also [Example session](sfs_example)
+See also [Example session](Example-session)
